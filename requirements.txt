@@ -1,0 +1,5 @@
+streamlit
+groq
+gtts
+streamlit-mic-recorder
+reportlab
